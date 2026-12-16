@@ -1,133 +1,4 @@
 {
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZMzBuUlpHb3pyWVVCcUNRLXJTMENubE5oX0dDMnhrNDNlWFhKQ3JxZFJZY0NxMGVvMmRsT0NMUzEzelpfWkctaTFWTW5fektyRU1zRUFjS3RVUHo3bUFzb05Wdw?oc=5": {
-    "title": "【速報】岡村丁寧、音楽メディアSkream!に降臨！その才能に刮目せよ！",
-    "tags": "Music",
-    "sentiment": "positive",
-    "sentiment_text": "新星登場！期待の注目アーティスト！",
-    "rating": 4,
-    "time_ago": "27日前",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZMzBuUlpHb3pyWVVCcUNRLXJTMENubE5oX0dDMnhrNDNlWFhKQ3JxZFJZY0NxMGVvMmRsT0NMUzEzelpfWkctaTFWTW5fektyRU1zRUFjS3RVUHo3bUFzb05Wdw?oc=5",
-    "summary_bullets": [
-      "個性派アーティスト『岡村丁寧』が音楽メディアSkream!に満を持して登場！",
-      "彼の独自の世界観と音楽が、ついに多くのリスナーに解き放たれる瞬間が到来！",
-      "日本の音楽シーンに新たな旋風を巻き起こすか、今後の活動から目が離せない！"
-    ],
-    "insight": "『岡村丁寧』という一度聞いたら忘れられない名前に秘められた、唯一無二の音楽性が遂にベールを脱ぐ予感。Skream!という影響力のあるメディアでフィーチャーされることで、そのディープな魅力がより多くの音楽ファンに届き、新たな刺激的な音楽体験が期待されます。",
-    "action_plan": "まずは彼の公式SNSやストリーミングサービスで楽曲をチェックしてみましょう！Skream!の特集記事も熟読して、彼のアーティスト像を深く掘り下げてみるのがおすすめです。",
-    "image_keyword": "Japanese music artist, indie music, Skream magazine",
-    "technical_terms": []
-  },
-  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iajZvVV9aYm5WUTF3Q2JFajhaU3gxdlBIOFh6NUhHaXY2ZTUzSXlFTlVoM1kyV1NZdkVlNFZ1Y0lvM2g5NW5iOGhpaWZPMkZTRi1UaFJQN2JZUVJEWDRydld3?oc=5": {
-    "title": "【速報】激戦のPredator League 2027 VALORANT Japan Round 準決勝、決勝へ駒を進めたのはこのチームだ！",
-    "tags": "eSports",
-    "sentiment": "positive",
-    "sentiment_text": "白熱のVALORANT準決勝！神プレーの連続で会場は最高潮！",
-    "rating": 5,
-    "time_ago": "4時間前",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iajZvVV9aYm5WUTF3Q2JFajhaU3gxdlBIOFh6NUhHaXY2ZTUzSXlFTlVoM1kyV1NZdkVlNFZ1Y0lvM2g5NW5iOGhpaWZPMkZTRi1UaFJQN2JZUVJEWDRydld3?oc=5",
-    "summary_bullets": [
-      "Predator League 2027 VALORANT Japan Round 準決勝の熱い試合結果が発表！",
-      "「チーム成美 vs 雨のち晴れ」「FA CLUB vs TEAM Z」という注目カードを制した決勝進出チームが決定！",
-      "いよいよ日本代表をかけた頂上決戦へ！さらなる激闘が期待される！"
-    ],
-    "insight": "VALORANTトッププレイヤーたちが繰り広げる、息をのむような戦略とスーパープレイの応酬は、eスポーツの醍醐味を存分に味わわせてくれます。選手たちの情熱と技術がぶつかり合う瞬間はまさに鳥肌もの！",
-    "action_plan": "決定した決勝進出チームの過去の試合をチェックして、彼らの強さの秘密を探ってみましょう！そして、もちろん来たる決勝戦を絶対にお見逃しなく！",
-    "image_keyword": "VALORANT eSports Tournament",
-    "technical_terms": [
-      {
-        "term": "VALORANT",
-        "explanation": "5対5で戦う、Riot Gamesが開発した大人気のタクティカルシューターゲーム。ユニークな能力を持つエージェントを選び、戦略と精密なAIMで勝利を目指します。"
-      },
-      {
-        "term": "Predator League",
-        "explanation": "Acerが主催する、アジア太平洋地域で展開される大規模なeスポーツ大会。VALORANTやPUBGなどの人気タイトルで競い合います。"
-      },
-      {
-        "term": "Japan Round",
-        "explanation": "Predator Leagueのアジア太平洋決勝大会へ進出するための、日本国内の予選大会を指します。"
-      },
-      {
-        "term": "準決勝",
-        "explanation": "決勝戦の直前に行われる試合。この試合に勝利したチームだけが決勝に進出し、優勝のチャンスを手にします。"
-      }
-    ]
-  },
-  "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiUWhQRVM1TWhZcG1tUjVneU1hY1Brc0J2NjJ6amE5dUtBbzNkYnVCNWhWQVp0QjZmTWxZ?oc=5": {
-    "title": "【速報】エーペックスレジェンズMDL杯、ついにGRAND FINALS開幕！熱狂の頂上決戦を見逃すな！",
-    "tags": "Game",
-    "sentiment": "positive",
-    "sentiment_text": "白熱必至！熱いバトルが今始まる！",
-    "rating": 5,
-    "time_ago": "9時間前",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiUWhQRVM1TWhZcG1tUjVneU1hY1Brc0J2NjJ6amE5dUtBbzNkYnVCNWhWQVp0QjZmTWxZ?oc=5",
-    "summary_bullets": [
-      "人気FPSゲーム『APEX LEGENDS』の大規模大会MDL杯、いよいよグランドファイナル突入！",
-      "プロゲーマーたちが繰り広げる、息をのむような頂上決戦の行方に注目が集まる！",
-      "伝説の瞬間が生まれる予感！歴史に残る激戦から目が離せない！"
-    ],
-    "insight": "APEX LEGENDSの頂点を決めるMDL杯グランドファイナルは、最高のスキルと戦略がぶつかり合う熱い戦いが魅力。esportsファンならずとも興奮すること間違いなしの必見イベントだ！",
-    "action_plan": "各ストリーマーの配信や公式チャンネルで、推しチームや選手の活躍をリアルタイムで応援してみましょう！",
-    "image_keyword": "APEX LEGENDS esports finals",
-    "technical_terms": [
-      {
-        "term": "APEX LEGENDS",
-        "explanation": "3人1組のチームで戦う、基本プレイ無料の人気バトルロイヤルFPSゲーム。"
-      },
-      {
-        "term": "MDL杯",
-        "explanation": "APEX LEGENDSのプロ・アマ混合の大規模esports大会。"
-      },
-      {
-        "term": "GRAND FINALS",
-        "explanation": "大会の最終戦。優勝チームを決める決定戦のこと。"
-      }
-    ]
-  },
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wLUZSRUFELW1tTU5LZzUtNzBXNmtlR1BzaUtEUGoxTjJUVmtjQmFNLXRMVXEzQXlUTlgyS2FGaEE4M3NtX0NhQTBrbHI4Ulg1Z1ViOTVOYnprQQ?oc=5": {
-    "title": "【涙腺崩壊注意！】Netflixで絶対観るべき感動映画10選！忘れられない名作に出会う旅へ！",
-    "tags": "Movie",
-    "sentiment": "positive",
-    "sentiment_text": "心揺さぶる傑作！",
-    "rating": 5,
-    "time_ago": "4日前",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wLUZSRUFELW1tTU5LZzUtNzBXNmtlR1BzaUtEUGoxTjJUVmtjQmFNLXRMVXEzQXlUTlgyS2FGaEE4M3NtX0NhQTBrbHI4Ulg1Z1ViOTVOYnprQQ?oc=5",
-    "summary_bullets": [
-      "Netflixで「今すぐ観られる」心温まる感動映画の厳選リストが公開！",
-      "涙なしでは語れない、人生を変えるような珠玉の10作品が一挙紹介！",
-      "今夜はブランケットとポップコーンを用意して、新たな感動体験に飛び込もう！"
-    ],
-    "insight": "Netflixが誇る感動作品の中から、観る人の心を深く揺さぶる10作品が厳選されました。日々の疲れを癒し、温かい涙を流したい時にぴったりのラインナップで、新たな名作との出会いが約束されます。",
-    "action_plan": "このリストから気になる1本を選んで、今すぐNetflixで視聴をスタート！感動の余韻に浸りながら、SNSで感想をシェアしてみるのもおすすめです。",
-    "image_keyword": "Netflix emotional movie",
-    "technical_terms": []
-  },
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MUExVZl9VNXVURzJ0N1JNR3hjQlBLdndJMmZ1UjdRb0pYSkdjOE9FTVZULUlvVUZzQmZodFF6RHExTlZWWTFXMzQ0TXVJakxXVjY0NkhlM0xwY25O?oc=5": {
-    "title": "BREIMEN『MEN in the mirror』レビュー解禁！心揺さぶる傑作を徹底解剖！",
-    "tags": "Music",
-    "sentiment": "positive",
-    "sentiment_text": "これは聴くしかない！注目の傑作ディスクが爆誕！",
-    "rating": 5,
-    "time_ago": "2日前",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MUExVZl9VNXVURzJ0N1JNR3hjQlBLdndJMmZ1UjdRb0pYSkdjOE9FTVZULUlvVUZzQmZodFF6RHExTlZWWTFXMzQ0TXVJakxXVjY0NkhlM0xwY25O?oc=5",
-    "summary_bullets": [
-      "BREIMENの最新作『MEN in the mirror』のサウンドの秘密が明らかに！",
-      "唯一無二のグルーヴとメッセージが深く掘り下げられ、新たな発見が満載！",
-      "聴けば聴くほどハマる中毒性！ライブでのパフォーマンスにも期待高まる！"
-    ],
-    "insight": "BREIMENが『MEN in the mirror』で提示するのは、単なる楽曲ではなく、リスナーの心に深く問いかける“音の哲学”！彼ら独自のジャンルレスなサウンドは、聴く者全てを新しい音楽体験へと誘います。",
-    "action_plan": "まずは『MEN in the mirror』をストリーミングでフルで聴いて、その世界観にどっぷり浸かってみましょう！他のBREIMENの楽曲も併せてチェックして、彼らの音楽の奥深さを堪能するべし！",
-    "image_keyword": "Japanese band, music review, rock",
-    "technical_terms": [
-      {
-        "term": "BREIMEN",
-        "explanation": "ジャンルレスな音楽性と高い演奏力で注目を集める日本のミクスチャーバンド。"
-      },
-      {
-        "term": "ディスクレビュー",
-        "explanation": "アルバムやシングルなどの音楽作品を評価し、その魅力や特徴を解説する記事のこと。"
-      }
-    ]
-  },
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85NjBwYTEwSG9sTld2Z1VMQVF6dV94QTdBUUlvQnNIMHl6VGlTSWcxREtQNV9Ea1M3ZVZuVmFBX2RBWGowcF9HdnBWa1E0TGwwMlE?oc=5": {
     "title": "ローム・ストリーツ新曲爆誕！『Sock It 2 My Pocket』で激シブビートと超絶ハイトーンラップに痺れろ！",
     "tags": "HipHop",
@@ -2865,7 +2736,7 @@
     "sentiment": "positive",
     "sentiment_text": "最高にポジティブな注目作",
     "rating": 5,
-    "time_ago": "13時間前",
+    "time_ago": "13日前",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yVkU0Y25Ienlwb2x3MjY3U2pBTzdBb09DdkVhQ3A1akNjYUJyNk8weGxlb2ZFSEFhZEFBUm1iV09oZXJXSG1WdWlybEQzdHVqRWc?oc=5",
     "summary_bullets": [
       "ついに顔出しに踏み切り、新たなビジュアルで話題沸騰！",
@@ -5006,7 +4877,7 @@
     "sentiment": "positive",
     "sentiment_text": "胸アツな来日決定",
     "rating": 5,
-    "time_ago": "4時間前",
+    "time_ago": "1日前",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxa2diZDctdlFOb25OZXlnMmNFWHJHakJEczBjWW5JV19WRGFXdmdaZGJIZFpzVjA3MlZyQ1Z1djhKeE5KWFk1VTN3VDF3RmVoT2tN?oc=5",
     "summary_bullets": [
       "新たな洋楽フェス「rockin'on sonic」が3度目の開催へ！",
@@ -5164,7 +5035,7 @@
     "sentiment": "positive",
     "sentiment_text": "胸アツな注目作",
     "rating": 5,
-    "time_ago": "2時間前",
+    "time_ago": "17時間前",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MTzEzVzVwUW10VDZqbnA1akZzOUFXRVh3Ry1wbFlVY2FfQjdtOWtiNEdjcUpDVzFfd29YRUJmaTNmSWlvX0RjOGNFeXl4NExIWGc?oc=5",
     "summary_bullets": [
       "Netflixの人気作から永遠の定番名作までを一挙網羅！",
@@ -5191,7 +5062,7 @@
     "sentiment": "positive",
     "sentiment_text": "期待の新作",
     "rating": 5,
-    "time_ago": "3時間前",
+    "time_ago": "18時間前",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbktQZ1FCTGs0eDBfTGwwZVR6ZG5sUVJBck1HbnBsbWtmV1JzQTdHcVFKNXN0SklkeDloYzdlZEczOWZVcVNrU0xEdmpmLVNNc2E4MVBma1VIaE4tdllYcWVsTGZPVnFLaEU0Q1AtQ04tcGJwamhfMzFySmpsX0hMdEd1UlZvZmNoc1I2dW5KNkIzVnkzbTg2bGpETWtNdEJHS0x1WnU3QUVhWWdWSDlCa00tNmVKbWFWLXJ3c3NEQ2JnUQ?oc=5",
     "summary_bullets": [
       "2026年12月に配信されるNetflixの注目新作情報が続々解禁！",
@@ -5290,6 +5161,141 @@
       {
         "term": "The Holy Bible",
         "explanation": "マニック・ストリート・プリーチャーズが1994年に発表した、美しくもダークで攻撃的な歴史的名盤アルバム。"
+      }
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYZ0txSXBoVEtvbXdiVmMzczR1N3BNZG5NQS1PbklhdXBHSTRINnJPc05XUlJvcXVaajJXMFp3NDNqOFIyNUVBbTRscENOb19xQ0gxNExEYk4tcFdVVVh3ZnRMeFJhSWlPUkE?oc=5": {
+    "title": "激熱バトルを制したのは誰だ!? 高校「ストリートファイター6」日本一が遂に決定！",
+    "tags": "Game",
+    "sentiment": "positive",
+    "sentiment_text": "激アツの頂上決戦",
+    "rating": 5,
+    "time_ago": "8時間前",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYZ0txSXBoVEtvbXdiVmMzczR1N3BNZG5NQS1PbklhdXBHSTRINnJPc05XUlJvcXVaajJXMFp3NDNqOFIyNUVBbTRscENOb19xQ0gxNExEYk4tcFdVVVh3ZnRMeFJhSWlPUkE?oc=5",
+    "summary_bullets": [
+      "個人戦はS高等学校のKotetsu選手が圧倒的な強さで日本一に輝く！",
+      "団体戦はN高等学校のチーム「神々のたけの味噌煮」が栄冠を掴み取る！",
+      "eスポーツシーンを牽引する高校生たちの熱すぎる戦いに大注目！"
+    ],
+    "insight": "次世代のeスポーツ界を背負う高校生たちのハイレベルな心理戦と華麗なコンボの応酬は、格ゲーマー必見の感動の嵐！若きファイターたちの熱量が画面越しに伝わってくる最高のトーナメントです。",
+    "action_plan": "配信のアーカイブやハイライト動画をチェックして、未来のスターたちの神プレイを目撃しよう！",
+    "image_keyword": "esports tournament gaming",
+    "technical_terms": [
+      {
+        "term": "ストリートファイター6",
+        "explanation": "カプコンが誇る大人気対戦格闘ゲームシリーズの最新作。初心者でも遊びやすい操作モードが搭載され、eスポーツとしても大人気。"
+      },
+      {
+        "term": "S高等学校・N高等学校",
+        "explanation": "ネットと通信を活用して学習を進める広域制の通信制高校。部活動としてのeスポーツにも非常に力を入れている。"
+      }
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzLWxmbmoxYmdVRzdGNjAzQjhGWndYU3gzdjdGUTExeTZJQ1JuSjE3V1hOOHA4cG1UZmU4Wko1YjZERXhCUUZmM2FDZnNYVkd6QkpIVDJWVVY1dXdZaExCZHlCQQ?oc=5": {
+    "title": "激アツ中間結果発表！「日本eスポーツアワード2026」で王者に輝くのは誰だ！？",
+    "tags": "Game",
+    "sentiment": "positive",
+    "sentiment_text": "注目の話題",
+    "rating": 5,
+    "time_ago": "13時間前",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzLWxmbmoxYmdVRzdGNjAzQjhGWndYU3gzdjdGUTExeTZJQ1JuSjE3V1hOOHA4cG1UZmU4Wko1YjZERXhCUUZmM2FDZnNYVkd6QkpIVDJWVVY1dXdZaExCZHlCQQ?oc=5",
+    "summary_bullets": [
+      "「日本eスポーツアワード2026」のファン投票中間結果が堂々公開！",
+      "大会賞に「LTK」、キャスター賞に岸大河など熱い面々がランクイン！",
+      "ゲーム賞には『LoL』や『VALORANT』など人気タイトルが名を連ねる！"
+    ],
+    "insight": "日本のeスポーツシーンを牽引するヒーローや名場面がひと目でわかる大注目企画！推しタイトルやキャスターの順位に、ファンならテンション爆上がり間違いなしの胸アツ中間結果となっています。",
+    "action_plan": "公式サイトで現在の投票状況をくわしくチェックして、あなたの推しに熱いエールを送りましょう！",
+    "image_keyword": "esports tournament gaming",
+    "technical_terms": [
+      {
+        "term": "VALORANT",
+        "explanation": "Riot Gamesが開発・運営している大人気の5対5タクティカルシューターゲーム。"
+      },
+      {
+        "term": "LoL",
+        "explanation": "「League of Legends」の略称で、世界中で絶大な人気を誇るマルチプレイヤーオンラインバトルアリーナゲーム。"
+      }
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnNVRaMG9CZUZISlRSYkVWSlV0bTdlLW5kbHRvYmhXV0wzTUNhRnMwSHYxUFJsckZMS0NoY3dyUkRqNUFsZFdwaHAtQW9oSG93bXg5Z1c0V0NTOG1OUG5tMkhUQmZ3T1RaZFZ6SnJEUjZmR05FbjhQVXRvZ0E?oc=5": {
+    "title": "熱狂再び！「VALORANT Masters Seoul 2027」開催決定＆視聴率・賞金総額に大注目！",
+    "tags": "Game",
+    "sentiment": "positive",
+    "sentiment_text": "注目の大会",
+    "rating": 5,
+    "time_ago": "1日前",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnNVRaMG9CZUZISlRSYkVWSlV0bTdlLW5kbHRvYmhXV0wzTUNhRnMwSHYxUFJsckZMS0NoY3dyUkRqNUFsZFdwaHAtQW9oSG93bXg5Z1c0V0NTOG1OUG5tMkhUQmZ3T1RaZFZ6SnJEUjZmR05FbjhQVXRvZ0E?oc=5",
+    "summary_bullets": [
+      "世界最高峰の熱戦が繰り広げられる「VALORANT Masters Seoul 2027」の概要が発表！",
+      "気になる賞金総額や驚異の視聴率データなど、eスポーツファンの熱い視線が集まるポイントを網羅",
+      "世界中の強豪チームがソウルで激突する瞬間を今から見逃すな！"
+    ],
+    "insight": "世界中で大人気のタクティカルシューター「VALORANT」の国際大会がいよいよソウルへ！トッププロたちの神エイムや戦略的なチームプレイが生み出す、一瞬たりとも目が離せないドラマチックな試合展開が最大の魅力です。",
+    "action_plan": "過去の名勝負や出場チームの最新情報をチェックして、大会開催に向けたテンションを高めておきましょう！",
+    "image_keyword": "esports tournament gaming",
+    "technical_terms": [
+      {
+        "term": "VALORANT",
+        "explanation": "Riot Gamesが開発・運営する大人気の5対5タクティカルFPSゲーム"
+      },
+      {
+        "term": "Masters",
+        "explanation": "世界各国の予選を勝ち抜いた強豪が集結する、VALORANTの公式世界大会の一つ"
+      }
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjbUJwOW15UUpmWDlyZjZLTjhXZ3JwT2lIbTNLN1lqcUt3VEdMWUNZZ2xlelpNdENNQmw1MmlOSlZyanlfS0YxVFE0cVdPcXBwM2lyaDJWOF9Md096eHJ1RFZCS3VTZWM?oc=5": {
+    "title": "今夜何観る？【2026年最新】Netflix最強映画ランキングTOP50を一挙チェック！",
+    "tags": "Movie",
+    "sentiment": "positive",
+    "sentiment_text\n": "見逃し厳禁の神ラインナップ！",
+    "rating": 5,
+    "time_ago": "1日前",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjbUJwOW15UUpmWDlyZjZLTjhXZ3JwT2lIbTNLN1lqcUt3VEdMWUNZZ2xlelpNdENNQmw1MmlOSlZyanlfS0YxVFE0cVdPcXBwM2lyaDJWOF9Md096eHJ1RFZCS3VTZWM?oc=5",
+    "summary_bullets": [
+      "日本でのTOP10入り週数とFilmarksのリアルな評価でガチ順位付け！",
+      "今、本当におもしろい話題作や名作がひと目でわかる",
+      "週末の映画鑑賞やイッキ見のスケジュールが即決できる"
+    ],
+    "insight": "世間の大ヒット記録とリアルなユーザー評価を掛け合わせた、ハズレなしの超信頼できるランキング！今みんなが熱狂している作品のトレンドが丸わかりです。",
+    "action_plan": "ランキング上位の作品を今すぐマイリストに追加して、次の休日はおうち映画館を満喫しましょう！",
+    "image_keyword": "streaming movie night",
+    "technical_terms": [
+      {
+        "term": "Filmarks",
+        "explanation": "国内最大級の映画やドラマ、アニメのレビューサービス。ユーザーのリアルな感想や評価が集まります。"
+      },
+      {
+        "term": "TOP10入り週数",
+        "explanation": "Netflixの週間ランキングに何週間ランクインし続けたかを示す、作品の人気とロングヒットの指標。"
+      }
+    ]
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VY1VOd1dTSlU5ZGV3SmRKOUZEVER6bjI0MUZqemUtVnNNbUJ0Y0N3cjl6ZGxSTTlvNUl4SjctQVZ1X1lxeEZmQVVVSEJBdC1pVnE5ZGREdTMtUzRsZUJ3dWxB?oc=5": {
+    "title": "音楽シーンの異端児・高岩遼の新作『TORCH SONG』を徹底深掘り！その魂を揺さぶる歌声に酔いしれろ！",
+    "tags": "Music",
+    "sentiment": "positive",
+    "sentiment_text": "圧倒的な才能\nに震える",
+    "rating": 5,
+    "time_ago": "2日前",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VY1VOd1dTSlU5ZGV3SmRKOUZEVER6bjI0MUZqemUtVnNNbUJ0Y0N3cjl6ZGxSTTlvNUl4SjctQVZ1X1lxeEZmQVVVSEJBdC1pVnE5ZGREdTMtUzRsZUJ3dWxB?oc=5",
+    "summary_bullets": [
+      "音楽シーンで圧倒的な存在感を放つ高岩遼の最新作『TORCH SONG』の魅力に迫る！",
+      "ジャンルの枠を超越した唯一無二のサウンドとボーカルワークが炸裂",
+      "音楽ファンなら絶対に聴き逃せない、エモーショナルな楽曲群を要チェック"
+    ],
+    "insight": "ジャズ、ロック、ソウルなど様々なルーツを感じさせる高岩遼の圧倒的な表現力。今作『TORCH SONG』でも、聴く者の心を一気に掴んで離さない強烈なグルーヴとドラマチックな世界観が全開です！",
+    "action_plan": "まずはサブスクで『TORCH SONG』を今すぐ聴いて、高岩遼の唯一無二の世界観に浸ってみましょう！",
+    "image_keyword": "jazz singer performance",
+    "technical_terms": [
+      {
+        "term": "ディスクレビュー",
+        "explanation": "音楽アルバムやシングルを聴いて、その魅力や音楽性を専門家やライターが解説・評価すること。"
+      },
+      {
+        "term": "TORCH SONG",
+        "explanation": "失恋や叶わぬ恋の切なさを歌い上げる、哀愁に満ちた楽曲のこと。"
       }
     ]
   }
